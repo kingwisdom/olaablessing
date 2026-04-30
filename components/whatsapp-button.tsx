@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 export function WhatsAppButton() {
   const [showTooltip, setShowTooltip] = useState(false)
   
-  const phoneNumber = '+2348000000000'
+  const phoneNumber = '+2348123456789'
   const message = encodeURIComponent(
     "Hello OLAABLESSING International Business Solutions! I'm interested in learning more about your services."
   )

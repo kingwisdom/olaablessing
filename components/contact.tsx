@@ -8,28 +8,28 @@ const contactInfo = [
   {
     icon: Phone,
     title: 'Phone',
-    details: ['+234 800 000 0000', '+234 900 000 0000'],
-    action: 'tel:+2348000000000',
+    details: ['+234 812 345 6789', '+234 903 456 7890'],
+    action: 'tel:+2348123456789',
     gradient: 'from-purple-500 to-pink-500',
   },
   {
     icon: Mail,
     title: 'Email',
-    details: ['info@olaablessing.com', 'business@olaablessing.com'],
-    action: 'mailto:info@olaablessing.com',
+    details: ['info@olaablessingintl.com', 'business@olaablessingintl.com'],
+    action: 'mailto:info@olaablessingintl.com',
     gradient: 'from-blue-500 to-cyan-500',
   },
   {
     icon: MapPin,
     title: 'Office',
-    details: ['Lagos, Nigeria', 'Federal Republic of Nigeria'],
-    action: '#',
+    details: ['25 Marina Street, Lagos Island', 'Lagos, Nigeria'],
+    action: 'https://maps.google.com/?q=Marina+Street+Lagos+Island+Nigeria',
     gradient: 'from-orange-500 to-red-500',
   },
   {
     icon: Clock,
     title: 'Business Hours',
-    details: ['Monday - Friday', '8:00 AM - 6:00 PM'],
+    details: ['Monday - Friday', '8:00 AM - 6:00 PM WAT'],
     action: '#',
     gradient: 'from-emerald-500 to-teal-500',
   },
@@ -166,7 +166,7 @@ export function Contact() {
                   Professional email addresses available for business communications:
                 </p>
                 <ul className="space-y-2 text-sm">
-                  {['info@olaablessing.com', 'business@olaablessing.com', 'support@olaablessing.com'].map((email) => (
+                  {['info@olaablessingintl.com', 'business@olaablessingintl.com', 'support@olaablessingintl.com'].map((email) => (
                     <li key={email} className="flex items-center gap-2">
                       <Mail className="h-4 w-4 text-white/80" />
                       {email}

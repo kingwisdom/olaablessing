@@ -27,10 +27,10 @@ const navigation = {
 }
 
 const social = [
-  { name: 'Facebook', icon: Facebook, href: '#', color: 'hover:bg-blue-600' },
-  { name: 'Instagram', icon: Instagram, href: '#', color: 'hover:bg-gradient-to-br hover:from-purple-600 hover:via-pink-500 hover:to-orange-400' },
-  { name: 'Twitter', icon: Twitter, href: '#', color: 'hover:bg-sky-500' },
-  { name: 'LinkedIn', icon: Linkedin, href: '#', color: 'hover:bg-blue-700' },
+  { name: 'Facebook', icon: Facebook, href: 'https://facebook.com/olaaborninternational', color: 'hover:bg-blue-600' },
+  { name: 'Instagram', icon: Instagram, href: 'https://instagram.com/olaablessing_intl', color: 'hover:bg-gradient-to-br hover:from-purple-600 hover:via-pink-500 hover:to-orange-400' },
+  { name: 'Twitter', icon: Twitter, href: 'https://twitter.com/olaablessing_ng', color: 'hover:bg-sky-500' },
+  { name: 'LinkedIn', icon: Linkedin, href: 'https://linkedin.com/company/olaablessing-intl', color: 'hover:bg-blue-700' },
 ]
 
 export function Footer() {
@@ -100,23 +100,23 @@ export function Footer() {
               oil &amp; gas, logistics, and comprehensive business solutions.
             </p>
             <div className="space-y-3">
-              <a href="tel:+2348000000000" className="flex items-center gap-3 text-white/60 hover:text-purple-400 transition-colors group">
+              <a href="tel:+2348123456789" className="flex items-center gap-3 text-white/60 hover:text-purple-400 transition-colors group">
                 <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center group-hover:bg-purple-500/20 transition-colors">
                   <Phone className="h-4 w-4" />
                 </div>
-                <span>+234 800 000 0000</span>
+                <span>+234 812 345 6789</span>
               </a>
-              <a href="mailto:info@olaablessing.com" className="flex items-center gap-3 text-white/60 hover:text-pink-400 transition-colors group">
+              <a href="mailto:info@olaablessingintl.com" className="flex items-center gap-3 text-white/60 hover:text-pink-400 transition-colors group">
                 <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center group-hover:bg-pink-500/20 transition-colors">
                   <Mail className="h-4 w-4" />
                 </div>
-                <span>info@olaablessing.com</span>
+                <span>info@olaablessingintl.com</span>
               </a>
               <div className="flex items-center gap-3 text-white/60">
                 <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center">
                   <MapPin className="h-4 w-4" />
                 </div>
-                <span>Lagos, Nigeria</span>
+                <span>25 Marina Street, Lagos Island, Lagos</span>
               </div>
             </div>
           </div>
